@@ -163,7 +163,7 @@ A queue follows the FIFO (First In, First Out) principle. The element inserted f
 
 **Answer:**
 
-Semantic HTML elements are tags that clearly describe the purpose of their content. They make HTML code easier to understand and improve accessibility.
+Semantic HTML elements tags that clearly describe the purpose of their content. They make HTML code easier to understand and improve accessibility.
 
 **Common Semantic HTML Elements:**
 
